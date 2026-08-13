@@ -1,0 +1,80 @@
+* {
+    margin: 0; /*espaco por fora do elemento*/
+    padding: 0;/*espaco por dentro do elemento*/
+    box-sizing: border-box;
+}
+body {
+font-family: Arial,sans-serif;
+background-color: #0f172a;
+color: white;
+}
+header {
+    background-color:#111827;
+    padding: 20px;
+}
+nav {
+    display: flex;
+    justify-content: space-between; /*coloca espaço entre o nome e o menu*/
+    align-items: center;
+}
+nav ul {
+    display: flex;
+    gap:25px ;
+    list-style: none;
+}
+nav ul li a{
+    text-decoration: none;
+    color: white;
+}
+nav ul li a:hover {
+    color: #3b82f6;
+}
+#inicio { /* # seleciona um ID*/
+    min-height: 100vh; /*min-height  altura minima , vh viewport height, ou seja, altura da area visivel da tela*/
+    display: flex;
+    align-items: center;
+    padding-left: 80px;
+}
+#inicio h1 {
+    font-size: 48px; /*font-size define o tamanho da fonte */
+    margin-bottom: 10px; /* top = cima | right = direita | bottom = baixo | left = esquerda */
+}
+#inicio h2 {
+    color: #3b82f6;
+    margin-bottom: 20px;
+}
+#inicio p {
+    max-width: 600px; /*max-width largura maxima*/
+}
+#inicio p:last-of-type{ /*last-of-type seleciona o ultimo elemento de determinado tipo*/
+     margin-bottom: 30px;
+     line-height: 1.6; /*controla o espaco vertical entre uma linha de texto e outra*/
+}
+#inicio p:first-of-type{ /*first-of-type seleciona o primeiro elemento de determinado tipo*/
+    color: #3b82f6;
+    font-size: 18px;
+    margin-bottom: 8px;
+}
+#inicio div a {
+    padding: 12px 24px;
+    /*        ↕     ↔
+       vertical horizontal */
+    background-color: #3b82f6;      
+    text-decoration: none; /*remove o sublinhado do link*/
+    border-radius: 8px;
+}
+#inicio div a:hover {
+    background-color: #2563eb;
+}
+#sobre {
+    padding: 60px;
+}
+#sobre h2 {
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+#sobre p {
+    line-height: 1.6;
+    margin-bottom: 15px;
+    max-width: 700px;
+}
