@@ -92,6 +92,8 @@ nav ul li a:hover {
     padding: 20px;
     border-radius: 10px;
     flex:1; /*flex:1 faz com que os artigos ocupem o mesmo tamanho, dividindo o espaço disponível igualmente entre eles*/
+    transition: all 0.3s ease; /* all = aplica a transição a todas as propriedades que mudarem . 0.3s = duração . ease = aceleração e desaceleração suaves */
+    
 }
 #habilidades div {
     display: flex;
@@ -105,4 +107,16 @@ nav ul li a:hover {
 }
 #habilidades article:hover {
     transform: translateY(-5px); /*translateY move o elemento para cima ou para baixo, nesse caso, -5px move o elemento 5 pixels para cima*/
+    box-shadow: 0px 10px 20px black;
+}
+#projetos {
+padding: 60px;
+}
+#projetos h2 {
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+#projetos article {
+    background-color: #1e293b;
+    padding: 20px;
 }
